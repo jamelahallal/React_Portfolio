@@ -1,0 +1,120 @@
+:root {
+  --bg-dark: #1e1a2f;
+  --bg-card: #2d2438;
+  --primary: #ff6b9d;
+  --primary-dark: #ff5288;
+  --text-light: #ffffff;
+  --text-gray: #c4b9e4; 
+  --border-glow: rgba(255, 107, 157, 0.3);
+  --accent-green: #00ffaa;
+  --nav-bg: #2d2438;
+}
+
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+}
+
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+/* Typography */
+.gradient-text {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--accent-green) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 700;
+}
+
+.text-gray { 
+  color: var(--text-gray); 
+}
+
+.text-light { 
+  color: var(--text-light); 
+}
+
+/* Layout Components */
+section { 
+  padding: 100px 0; 
+}
+
+.bg-card-section { 
+  background-color: var(--bg-card); 
+}
+
+/* Section Backgrounds */
+.dark-section-bg {
+  background-color: var(--bg-dark);
+  padding: 100px 0;
+}
+
+.section-separator {
+  background-color: #f5f5f7;  
+  height: 40px;
+  width: 100%;
+}
+
+/* Cards */
+.glow-hover {
+  background: var(--bg-card);
+  padding: 40px 25px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.glow-hover:hover {
+  box-shadow: 0 0 20px var(--border-glow);
+  transform: translateY(-5px);
+  border-color: var(--primary);
+}
+
+/* Dark section card variation */
+.dark-section-bg .glow-hover {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+.dark-section-bg .bg-card-section {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+/* Navigation */
+.navbar-custom {
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.nav-link-custom {
+  color: white !important;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-link-custom:hover {
+  color: var(--primary) !important;
+}
+
+/* Contact Cards */
+.contact-card {
+  background: rgba(255, 107, 157, 0.1);
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20px;
+  color: var(--primary);
+}
